@@ -1,0 +1,96 @@
+import { Room, Booking } from "./types";
+import standardRoom from "@/assets/standard-room.jpg";
+import deluxeRoom from "@/assets/deluxe-room.jpg";
+import suiteRoom from "@/assets/suite-room.jpg";
+
+export const mockRooms: Room[] = [
+  {
+    id: "1",
+    name: "Standard Room",
+    type: "Standard",
+    capacity: 2,
+    price: 99,
+    status: "available",
+    image: standardRoom,
+    description: "Comfortable room with modern amenities and city view.",
+  },
+  {
+    id: "2",
+    name: "Deluxe Room",
+    type: "Deluxe",
+    capacity: 3,
+    price: 149,
+    status: "available",
+    image: deluxeRoom,
+    description: "Spacious room with premium furnishings and panoramic views.",
+  },
+  {
+    id: "3",
+    name: "Executive Suite",
+    type: "Suite",
+    capacity: 4,
+    price: 299,
+    status: "occupied",
+    image: suiteRoom,
+    description: "Luxurious suite with separate living area and premium amenities.",
+  },
+  {
+    id: "4",
+    name: "Presidential Suite",
+    type: "Suite",
+    capacity: 6,
+    price: 499,
+    status: "available",
+    image: suiteRoom,
+    description: "Ultimate luxury with multiple rooms and exclusive services.",
+  },
+  {
+    id: "5",
+    name: "Standard Room 102",
+    type: "Standard",
+    capacity: 2,
+    price: 99,
+    status: "maintenance",
+    image: standardRoom,
+    description: "Comfortable room currently undergoing maintenance.",
+  },
+  {
+    id: "6",
+    name: "Deluxe Room 201",
+    type: "Deluxe",
+    capacity: 3,
+    price: 149,
+    status: "available",
+    image: deluxeRoom,
+    description: "Premium room with elegant decor and modern facilities.",
+  },
+];
+
+export const mockBookings: Booking[] = [
+  {
+    id: "B001",
+    roomId: "3",
+    roomName: "Executive Suite",
+    guestName: "John Smith",
+    guestEmail: "john.smith@example.com",
+    guestPhone: "+1234567890",
+    checkIn: "2024-01-15",
+    checkOut: "2024-01-18",
+    guests: 2,
+    totalPrice: 897,
+    status: "checked-in",
+  },
+  {
+    id: "B002",
+    roomId: "2",
+    roomName: "Deluxe Room",
+    guestName: "Sarah Johnson",
+    guestEmail: "sarah.j@example.com",
+    guestPhone: "+1234567891",
+    checkIn: "2024-01-20",
+    checkOut: "2024-01-22",
+    guests: 2,
+    totalPrice: 298,
+    status: "confirmed",
+  },
+];
